@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clustervave",
+        "uuid": 46303920,
+        "checksum": "9ajkcw"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
